@@ -1,13 +1,13 @@
 {
   "meta": {
     "station": "Noarlunga",
-    "generated_utc": "2026-12-03T10:50:09Z"
+    "generated_utc": "2026-12-03T11:05:10Z"
   },
   "current": {
-    "timestamp_utc": "2026-12-03T10:40:00+00:00",
-    "timestamp_local": "2026-12-03T21:10:00+10:30",
-    "air_temp": 17.3,
-    "apparent_temp": 16.5
+    "timestamp_utc": "2026-12-03T11:00:00+00:00",
+    "timestamp_local": "2026-12-03T21:30:00+10:30",
+    "air_temp": 17.4,
+    "apparent_temp": 17.4
   },
   "forecast": [
     {
@@ -29,18 +29,18 @@
     {
       "date": "2026-12-05",
       "temp_min": "13",
-      "temp_max": "26",
+      "temp_max": "27",
       "precis": "Mostly sunny.",
       "icon": 3,
-      "rain_probability": "0"
+      "rain_probability": "5"
     },
     {
       "date": "2026-12-06",
       "temp_min": "16",
       "temp_max": "34",
-      "precis": "Mostly sunny.",
-      "icon": 3,
-      "rain_probability": "30"
+      "precis": "Possible shower developing.",
+      "icon": 17,
+      "rain_probability": "40"
     },
     {
       "date": "2026-12-07",
@@ -54,22 +54,22 @@
       "date": "2026-12-08",
       "temp_min": "14",
       "temp_max": "27",
-      "precis": "Mostly sunny.",
-      "icon": 3,
-      "rain_probability": "5"
+      "precis": "Sunny.",
+      "icon": 1,
+      "rain_probability": "0"
     },
     {
       "date": "2026-12-09",
-      "temp_min": "12",
-      "temp_max": "24",
-      "precis": "Sunny.",
-      "icon": 1,
+      "temp_min": "13",
+      "temp_max": "25",
+      "precis": "Partly cloudy.",
+      "icon": 3,
       "rain_probability": "10"
     },
     {
       "date": "2026-12-10",
-      "temp_min": "13",
-      "temp_max": "26",
+      "temp_min": "14",
+      "temp_max": "27",
       "precis": "Cloud clearing.",
       "icon": 3,
       "rain_probability": "10"
